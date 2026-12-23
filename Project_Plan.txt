@@ -1,0 +1,8 @@
+PMO PROJECT PLAN
+
+1. Project A - Requirement Analysis
+2. Project B - Development
+3. Project C - Testing
+4. Project D - Deployment
+
+Objective: Track project activities and monitor progress.
